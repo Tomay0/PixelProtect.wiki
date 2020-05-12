@@ -1,4 +1,4 @@
-## How does PixelProtect work?
+## Pixel Protect Wiki
 
 This plugin allows players to create **protections** to protect an area of land from other players. The area is rectangular and extends infinitely in the y-axis.
 
