@@ -1,0 +1,1 @@
+[Wiki home](https://github.com/Tomay0/PixelProtect/wiki)
