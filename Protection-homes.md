@@ -23,4 +23,6 @@ If you don't type a home name, then the default home will be updated.
 ```/pr homes```
 ```/pr homes <protection name>```
 
-If you don't specify a protection name, it will list all protections you can teleport to and their homes (this may include some that you have not been invited to).
+```/pr homes``` shows you all protections you can teleport to.
+
+If you type ```/pr homes <protection name>``` then it gives you a list of homes within a protection you can teleport to.
