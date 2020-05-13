@@ -1,8 +1,8 @@
-### List all your protections
+### Show the protection you're standing in
 
-```/pr list```
+```/pr here```
 
-Type ```/pr list``` to show all the protections you have permissions for. This also tells you what those permissions are.
+Type ```/pr here``` to show the protection you are standing in.
 
 ### Show protection borders
 
