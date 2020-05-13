@@ -42,3 +42,12 @@ Example:
 A player named Player123 wants to see your protection, but you don't trust them enough to let them access your chests or build blocks. You could give them the home and interact permissions without giving them member access by typing some commands: ```/pr setperm MyProtection Player123 interact true``` ```/pr setperm MyProtection Player123 home true```. You can retype the command with false instead of true to revoke those permissions: ```/pr setperm MyProtection Player123 interact false``` ```/pr setperm MyProtection Player123 home false```.
 
 You can also reconfigure what permissions each level is allowed to have by default. Check out the [protection configuration guide](Protection-configuration) to see how to do this.
+
+## Viewing permissions
+
+```/pr perms```
+```/pr perms <protection name>```
+
+Type the protection name with this command to see what users have what permissions for a protection.
+
+If you don't specify a protection name, you can view all protections you have permissions in and what those permissions are.
