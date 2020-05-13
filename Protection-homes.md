@@ -1,1 +1,26 @@
-TODO
+# Protection homes
+
+A protection home is a location that you or any members of the protection can teleport to. The default home is called "home" and is set to where you are standing when you first create your protection.
+
+There is no limit at the moment on homes. This page will be updated with updated limitations.
+
+## Teleporting to a home
+
+```/pr home <protection name>```
+```/pr home <protection name> <home name>```
+
+If you don't type a home name, then you will be teleported to the default home. If you want to teleport to the home named "farm" in your base called "MyBase", you would type ```/pr home MyBase farm```
+
+## Setting a home
+
+```/pr sethome <protection name>```
+```/pr sethome <protection name> <home name>```
+
+If you don't type a home name, then the default home will be updated.
+
+## Listing homes
+
+```/pr homes```
+```/pr homes <protection name>```
+
+If you don't specify a protection name, it will list all protections you can teleport to and their homes (this may include some that you have not been invited to).
