@@ -4,6 +4,12 @@
 
 Type ```/pr here``` to show the protection you are standing in.
 
+### Show the size of your protection
+
+```/pr size <name>```
+
+Shows the area and diameter in both directions.
+
 ### Show protection borders
 
 ```/pr show <name>```
