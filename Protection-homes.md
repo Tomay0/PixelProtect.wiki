@@ -18,6 +18,12 @@ If you don't type a home name, then you will be teleported to the default home. 
 
 If you don't type a home name, then the default home will be updated.
 
+## Deleting a home
+
+```/pr delhome <protection name> <home name>```
+
+You cannot delete the default home.
+
 ## Listing homes
 
 ```/pr homes```
