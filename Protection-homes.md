@@ -2,8 +2,6 @@
 
 A protection home is a location that you or any members of the protection can teleport to. The default home is called "home" and is set to where you are standing when you first create your protection.
 
-There is no limit at the moment on homes. This page will be updated with updated limitations.
-
 ## Teleporting to a home
 
 ```/pr home <protection name>```
@@ -17,6 +15,8 @@ If you don't type a home name, then you will be teleported to the default home. 
 ```/pr sethome <protection name> <home name>```
 
 If you don't type a home name, then the default home will be updated.
+
+The number of extra homes you are allowed to set depends on the size of your protection by blocks claimed. If you try to set a home, you may be told how many blocks you need to claim to be able to set another home. You can use ```/pr expand``` to expand your protection accordingly.
 
 ## Deleting a home
 
