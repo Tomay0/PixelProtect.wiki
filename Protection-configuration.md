@@ -1,6 +1,6 @@
 # Advanced configuration of a protection
 
-The default configuration of a protection is to be as restrictive as possible to anyone who is not a member of a protection. But it is likely you may want to ease those restrictions for multiple reasons. A possible reason might be to allow anyone to use an EXP grinder. If you don't protect the XP grinder then people could grief it, but if you fully protect it then you are forced to update the permissions of any player that wants to use it. Instead, you can configure it in a way that allows people to use the EXP grinder without griefing it.
+The default configuration of a protection is to be as restrictive as possible to anyone who is not a member of a protection. But it is likely you may want to ease those restrictions for multiple reasons. A possible reason might be to allow anyone to use an EXP grinder. If you don't protect the EXP grinder then people could grief it, but if you fully protect it then you are forced to update the permissions of any player that wants to use it. Instead, you can configure it in a way that allows people to use the EXP grinder without griefing it.
 
 ## Change permission level permissions
 
