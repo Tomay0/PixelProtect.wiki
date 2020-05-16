@@ -58,4 +58,4 @@ All protection measures in your protection are removed to make it similar to the
 
 ```/pr configpreset <name> public_farm```
 
-This will enable interact, kill_friendly, kill_hostile, chest and /pr home for all users. In general, this would make a good setup for a shared enderman EXP farm or anything similar.
+This will enable interact, kill_friendly, kill_hostile, chest and /pr home for all users. This will also set the minimum level required for building to member (same as default). In general, this would make a good setup for a shared enderman EXP farm or anything similar.
