@@ -58,4 +58,4 @@ All protection measures in your protection are removed to make it similar to the
 
 ```/pr configpreset <name> public_farm```
 
-Has interact, kill_friendly, kill_hostile, chest and /pr home enabled for all users. The rest of the settings are equivalent to default. This particular preset will not change your flags, but will change your minimum permission levels. In general, this would make a good setup for a shared enderman EXP farm or anything similar.
+This will enable interact, kill_friendly, kill_hostile, chest and /pr home for all users. In general, this would make a good setup for a shared enderman EXP farm or anything similar.
