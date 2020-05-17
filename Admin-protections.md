@@ -11,7 +11,7 @@ It is expected that you at least have an admin protection around spawn.
 
 It is also a good idea to create an unclaimable buffer zone between spawn and the wilderness, this is an area where people can break blocks and kill mobs, but can't claim land.
 
-You might also want to claim parts of the end or nether.
+You might also want to claim parts of the end or nether, assuming claiming is enabled in those worlds.
 
 ## Create an admin protection
 
