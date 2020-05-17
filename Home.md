@@ -22,6 +22,6 @@ Consider the following guides to get started:
 
 For server owners, consider these guides on how to set up the plugin for your server:
 
-#### [Config file](Config-file)
-#### [Admin protections](Admin-protections)
-#### [Importing from Grief Prevention plugin](Import-from-grief-prevention)
+#### [Admin protections](Admin-protections) - learn how to make administrative regions in your server that other players can't claim.
+#### [Config file](Config-file) - modify the configuration of the plugin to suit your servers needs.
+#### [Importing from Grief Prevention plugin](Import-from-grief-prevention) - learn to import claims from the grief prevention plugin.
