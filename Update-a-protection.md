@@ -27,3 +27,9 @@ You can also move your protection to where you are standing with ```/pr move```.
 ```/pr rename <old name> <new name>```
 
 This command is very straightforward. Just make sure the new name you pick is unique and doesn't have any spaces. You do not need to confirm when you rename.
+
+## Removing your protection
+
+```/pr remove <name>```
+
+Does this command even need an explanation?
