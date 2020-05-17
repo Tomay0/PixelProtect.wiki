@@ -3,7 +3,7 @@
 Admin protections are built in the same way as normal protections except there are several differences:
 
 * Anyone with the ```pixelprotect.admin``` permission can create, edit and modify admin protections.
-* Admin protections do not have a player permission system or homes.
+* Admin protections do not have homes or a player permission system.
 * Admin protections can overlap each other.
 * Admin protections do not cost in-game currency to create or update.
 
